@@ -1,7 +1,7 @@
 name: Release (VS Code Marketplace OIDC & Open VSX)
 
 # Dormant release template:
-# 1. Replace "your-publisher-id" in extensions/obsidian-theme/package.json with your real Publisher ID.
+# 1. Verify "publisher" in extensions/obsidian-theme/package.json matches your Marketplace Publisher ID ("adarshvishal").
 # 2. For VS Code Marketplace:
 #    - Create publisher at https://marketplace.visualstudio.com/manage
 #    - Link Trusted Publishing (OIDC) to adarshvishalff15/obsidian-dev-theme and release.yml

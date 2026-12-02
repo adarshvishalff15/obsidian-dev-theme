@@ -32,7 +32,6 @@ Or use **Extensions → `...` → Install from VSIX...** inside Antigravity IDE.
 
 ## 3. Install from Visual Studio Marketplace *(After Publishing)*
 
-Replace `your-publisher-id` once published:
 ```bash
-code --install-extension your-publisher-id.obsidian-dev-theme
+code --install-extension adarshvishal.obsidian-dev-theme
 ```

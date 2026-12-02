@@ -26,5 +26,5 @@
 
 ## Phase 5 — Global Marketplace Release *(Manual User Setup)*
 - Create personal GitHub repository and push `main`
-- Create free personal Visual Studio Marketplace Publisher ID (replace `your-publisher-id`)
+- Personal Visual Studio Marketplace Publisher ID configured (`adarshvishal`)
 - Link GitHub repository via Marketplace **Trusted Publishing (OIDC)** and enable release publishing
