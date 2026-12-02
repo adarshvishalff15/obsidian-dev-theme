@@ -20,6 +20,12 @@ An independent, open-source developer theme ecosystem featuring refined **Dark**
 2. Run **Preferences: Color Theme** and choose **Obsidian Dark**, **Obsidian Midnight**, or **Obsidian Light**.
 3. Run **Preferences: File Icon Theme** and choose **Obsidian Icons**.
 
+## Links
+
+- [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=adarshvishal.obsidian-dev-theme)
+- [GitHub Repository](https://github.com/adarshvishalff15/obsidian-dev-theme)
+- [Open VSX Registry](https://open-vsx.org/extension/adarshvishal/obsidian-dev-theme)
+
 ## License
 
 MIT License — see [LICENSE](./LICENSE).

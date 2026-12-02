@@ -30,8 +30,14 @@ Or use **Extensions → `...` → Install from VSIX...** inside Antigravity IDE.
 3. Open Command Palette (`Ctrl+Shift+P`) → **Preferences: Color Theme** → pick **Obsidian Dark**, **Obsidian Midnight**, or **Obsidian Light**.
 4. Open Command Palette (`Ctrl+Shift+P`) → **Preferences: File Icon Theme** → pick **Obsidian Icons**.
 
-## 3. Install from Visual Studio Marketplace *(After Publishing)*
+## 3. Install from Visual Studio Marketplace
+
+Install directly from the [Visual Studio Marketplace listing](https://marketplace.visualstudio.com/items?itemName=adarshvishal.obsidian-dev-theme):
 
 ```bash
 code --install-extension adarshvishal.obsidian-dev-theme
 ```
+
+## 4. Install from Open VSX (Antigravity IDE Public Gallery)
+
+Once namespace verification ([#16586](https://github.com/EclipseFdn/open-vsx.org/issues/16586)) completes, install from [Open VSX](https://open-vsx.org/extension/adarshvishal/obsidian-dev-theme) via the Antigravity IDE Extensions view (`Ctrl+Shift+X`).

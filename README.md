@@ -8,7 +8,13 @@ An independent, personal open-source developer theme ecosystem built around deep
 
 - **Independent & Free:** MIT-licensed personal open-source project.
 - **Three Tuned Variants:** **Obsidian Dark**, **Obsidian Midnight** (OLED), and **Obsidian Light** (warm ivory).
-- **Modular Ecosystem:** VS Code extension, original SVG file icons, curated snippets, desktop SVG wallpapers, validation tooling, and CI automation.
+- **Modular Ecosystem:** VS Code extension, 22 original SVG file icons, curated snippets, desktop SVG wallpapers, validation tooling, and CI automation.
+
+### Install & Links
+
+- **VS Code Marketplace:** [Obsidian — Developer Theme Collection](https://marketplace.visualstudio.com/items?itemName=adarshvishal.obsidian-dev-theme) (`code --install-extension adarshvishal.obsidian-dev-theme`)
+- **Open VSX Registry (Antigravity IDE):** [adarshvishal.obsidian-dev-theme](https://open-vsx.org/extension/adarshvishal/obsidian-dev-theme) *(pending namespace claim [#16586](https://github.com/EclipseFdn/open-vsx.org/issues/16586))*
+- **Source Code:** [github.com/adarshvishalff15/obsidian-dev-theme](https://github.com/adarshvishalff15/obsidian-dev-theme)
 
 ---
 
@@ -16,13 +22,14 @@ An independent, personal open-source developer theme ecosystem built around deep
 
 ```text
 obsidian-dev-theme/
-├── .github/                  # Issue/PR templates, CI validation, OIDC release template
-├── assets/                   # Banners, vector logo, wallpapers, screenshot checklist
-├── docs/                     # Installation, palette tokens, compatibility, roadmap
+├── .github/                   # Issue/PR templates, CI validation, OIDC/Open VSX release template
+├── assets/                    # Banners, vector logo, wallpapers, screenshot checklist
+├── docs/                      # Installation, palette tokens, compatibility, roadmap
+├── examples/                  # Multi-language sample showcase files
 ├── extensions/obsidian-theme/ # Installable VS Code / Antigravity extension package
-├── scripts/                  # Asset generation, schema/contrast validation, VSIX build
+├── scripts/                   # Asset generation, schema/contrast validation, VSIX build
 ├── LICENSE
-└── package.json              # Root build & validation tooling (@vscode/vsce, ajv)
+└── package.json               # Root build & validation tooling (@vscode/vsce, ajv)
 ```
 
 ---
