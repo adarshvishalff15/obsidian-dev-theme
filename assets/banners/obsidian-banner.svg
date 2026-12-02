@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B0D"/>
+      <stop offset="60%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#17161C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="240" cy="160" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6AD60" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <line x1="0" y1="319" x2="1280" y2="319" stroke="#242329" stroke-width="2"/>
+  <g transform="translate(120, 64) scale(0.75)">
+    <polygon points="128,36 58,84 92,128" fill="#22212A"/>
+    <polygon points="128,36 92,128 128,88" fill="#2E2C38"/>
+    <polygon points="128,36 128,88 164,128" fill="#1D1C24"/>
+    <polygon points="128,36 164,128 198,84" fill="#15141A"/>
+    <polygon points="58,84 58,172 92,128" fill="#18171E"/>
+    <polygon points="198,84 164,128 198,172" fill="#100F14"/>
+    <polygon points="128,88 92,128 128,174" fill="#26242E"/>
+    <polygon points="128,88 128,174 164,128" fill="#1A1920"/>
+    <polygon points="92,128 58,172 128,220" fill="#131218"/>
+    <polygon points="92,128 128,220 128,174" fill="#1D1C23"/>
+    <polygon points="128,174 128,220 164,128" fill="#121117"/>
+    <polygon points="164,128 128,220 198,172" fill="#0D0D11"/>
+    <polygon points="128,36 58,84 58,172 128,220 198,172 198,84" stroke="#E2BD78" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M128 36V88L92 128L128 174V220M128 88L164 128L128 174M58 84L92 128M198 84L164 128" stroke="#D6AD60" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <text x="355" y="150" fill="#E8E2D7" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="60" font-weight="600" letter-spacing="10">OBSIDIAN</text>
+  <text x="358" y="196" fill="#D6AD60" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="22" font-weight="500" letter-spacing="2">INDEPENDENT DEVELOPER THEME ECOSYSTEM</text>
+  <text x="358" y="236" fill="#938F99" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18">Dark · Midnight · Light · Original SVG Icons · Snippets</text>
+</svg>

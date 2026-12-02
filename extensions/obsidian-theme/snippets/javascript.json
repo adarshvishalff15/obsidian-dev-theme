@@ -1,0 +1,27 @@
+{
+  "Console Log": {
+    "prefix": "clg",
+    "body": ["console.log($1);"],
+    "description": "Log expression to console"
+  },
+  "Arrow Function": {
+    "prefix": "arf",
+    "body": ["const ${1:name} = (${2:params}) => {", "\t$0", "};"],
+    "description": "Create an arrow function"
+  },
+  "Async Function": {
+    "prefix": "afn",
+    "body": ["async function ${1:name}(${2:params}) {", "\t$0", "}"],
+    "description": "Create an async function"
+  },
+  "Try Catch Block": {
+    "prefix": "tryc",
+    "body": ["try {", "\t$1", "} catch (${2:error}) {", "\t$0", "}"],
+    "description": "Create a try/catch block"
+  },
+  "ES Module Import": {
+    "prefix": "imp",
+    "body": ["import { ${2:name} } from \"${1:module}\";"],
+    "description": "Named ES module import"
+  }
+}

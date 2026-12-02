@@ -1,0 +1,24 @@
+:root {
+  --obs-canvas: #0b0b0d;
+  --obs-surface: #101013;
+  --obs-elevated: #1b1b20;
+  --obs-gold: #d6ad60;
+  --obs-text: #e8e2d7;
+}
+
+.obsidian-shell {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background: var(--obs-canvas);
+  color: var(--obs-text);
+  font-family: system-ui, sans-serif;
+}
+
+.obsidian-header {
+  padding: 2rem 2.5rem;
+  border: 1px solid #242329;
+  border-top: 2px solid var(--obs-gold);
+  background: var(--obs-surface);
+  border-radius: 0.75rem;
+}

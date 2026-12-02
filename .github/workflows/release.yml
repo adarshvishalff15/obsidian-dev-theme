@@ -1,0 +1,64 @@
+name: Release (VS Code Marketplace OIDC & Open VSX)
+
+# Dormant release template:
+# 1. Replace "your-publisher-id" in extensions/obsidian-theme/package.json with your real Publisher ID.
+# 2. For VS Code Marketplace:
+#    - Create publisher at https://marketplace.visualstudio.com/manage
+#    - Link Trusted Publishing (OIDC) to adarshvishalff15/obsidian-dev-theme and release.yml
+#      (Note: for private repos, run this workflow within 48 hours of creating the policy.)
+#    - Set repository variable ENABLE_MARKETPLACE_PUBLISH=true
+# 3. For Antigravity IDE public gallery (Open VSX - https://open-vsx.org):
+#    - Create matching namespace, add OVSX_PAT secret, and set ENABLE_OPENVSX_PUBLISH=true
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_publish:
+        description: "Confirm publishing to configured extension registries"
+        type: boolean
+        required: true
+        default: false
+
+jobs:
+  publish:
+    if: ${{ github.event.inputs.confirm_publish == true && (vars.ENABLE_MARKETPLACE_PUBLISH == 'true' || vars.ENABLE_OPENVSX_PUBLISH == 'true') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install root tooling
+        run: npm ci
+
+      - name: Validate and build VSIX
+        run: npm run package
+
+      - name: Verify publisher placeholder is replaced
+        run: |
+          node -e '
+            const m = require("./extensions/obsidian-theme/package.json");
+            if (!m.publisher || m.publisher === "your-publisher-id") {
+              throw new Error("Replace your-publisher-id before publishing.");
+            }
+          '
+
+      - name: Publish to Visual Studio Marketplace (VS Code) via OIDC
+        if: ${{ vars.ENABLE_MARKETPLACE_PUBLISH == 'true' }}
+        working-directory: extensions/obsidian-theme
+        run: npx @vscode/vsce publish --oidc --packagePath ../../dist/*.vsix
+
+      - name: Publish to Open VSX Registry (Antigravity IDE gallery)
+        if: ${{ vars.ENABLE_OPENVSX_PUBLISH == 'true' }}
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: npx --yes ovsx publish dist/*.vsix

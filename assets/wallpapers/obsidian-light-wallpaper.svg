@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" fill="none">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="3840" y2="2160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFEAE0"/>
+      <stop offset="100%" stop-color="#FAF7F1"/>
+    </linearGradient>
+    <radialGradient id="wglow" cx="1920" cy="1080" r="1100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6E21" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#EFEAE0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="3840" height="2160" fill="url(#wbg)"/>
+  <rect width="3840" height="2160" fill="url(#wglow)"/>
+  <g opacity="0.9">
+    <polygon points="1920,460 1440,790 1685,1080" fill="#EDE6D9"/>
+    <polygon points="1920,460 1685,1080 1920,810" fill="#E5DEC9"/>
+    <polygon points="1920,460 1920,810 2155,1080" fill="#EDE6D9"/>
+    <polygon points="1920,460 2155,1080 2400,790" fill="#E5DEC9"/>
+    <polygon points="1440,790 1440,1370 1685,1080" fill="#E5DEC9"/>
+    <polygon points="2400,790 2155,1080 2400,1370" fill="#EDE6D9"/>
+    <polygon points="1685,1080 1440,1370 1920,1700" fill="#EDE6D9"/>
+    <polygon points="1685,1080 1920,1700 1920,1370" fill="#E5DEC9"/>
+    <polygon points="2155,1080 1920,1370 1920,1700" fill="#EDE6D9"/>
+    <polygon points="2155,1080 1920,1700 2400,1370" fill="#E5DEC9"/>
+    <polygon points="1920,460 1440,790 1440,1370 1920,1700 2400,1370 2400,790" stroke="#8C5E14" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M1920 460V810L1685 1080L1920 1370V1700M1920 810L2155 1080L1920 1370M1440 790L1685 1080M2400 790L2155 1080" stroke="#8C5E14" stroke-opacity="0.55" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "obsidian-dev-theme-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tooling and automation workspace for the Obsidian independent open-source developer theme ecosystem.",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate-themes.mjs",
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/build.mjs --package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1",
+    "ajv": "^8.20.0"
+  }
+}

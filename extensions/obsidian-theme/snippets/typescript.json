@@ -1,0 +1,46 @@
+{
+  "React Component (TSX)": {
+    "prefix": "rfc",
+    "body": [
+      "interface ${1:Component}Props {",
+      "\t${2:title}: string;",
+      "}",
+      "",
+      "export function ${1:Component}({ ${2:title} }: ${1:Component}Props) {",
+      "\treturn (",
+      "\t\t<div>",
+      "\t\t\t<h1>{${2:title}}</h1>$0",
+      "\t\t</div>",
+      "\t);",
+      "}"
+    ],
+    "description": "Create a typed React functional component"
+  },
+  "Interface Definition": {
+    "prefix": "iface",
+    "body": ["export interface ${1:Name} {", "\t${2:id}: ${3:string};$0", "}"],
+    "description": "Create an exported TypeScript interface"
+  },
+  "Type Alias": {
+    "prefix": "talias",
+    "body": ["export type ${1:Name} = ${2:unknown};"],
+    "description": "Create an exported type alias"
+  },
+  "Typed Async Function": {
+    "prefix": "tafn",
+    "body": ["export async function ${1:name}(${2:params}): Promise<${3:void}> {", "\t$0", "}"],
+    "description": "Create a typed exported async function"
+  },
+  "Try Catch Typed Error": {
+    "prefix": "tryc",
+    "body": [
+      "try {",
+      "\t$1",
+      "} catch (error: unknown) {",
+      "\tconst message = error instanceof Error ? error.message : String(error);",
+      "\t$0",
+      "}"
+    ],
+    "description": "Try/catch with unknown error narrowing"
+  }
+}

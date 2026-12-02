@@ -1,0 +1,46 @@
+{
+  "Accessible Focus Ring": {
+    "prefix": "focusring",
+    "body": [
+      ":focus-visible {",
+      "\toutline: 2px solid ${1:#d6ad60};",
+      "\toutline-offset: 2px;",
+      "}$0"
+    ],
+    "description": "Keyboard-accessible focus-visible outline"
+  },
+  "Obsidian Root Design Tokens": {
+    "prefix": "obstokens",
+    "body": [
+      ":root {",
+      "\t--bg-canvas: #0b0b0d;",
+      "\t--bg-surface: #101013;",
+      "\t--bg-elevated: #1b1b20;",
+      "\t--text-primary: #e8e2d7;",
+      "\t--text-muted: #938f99;",
+      "\t--accent-gold: #d6ad60;",
+      "\t--border-subtle: #242329;",
+      "}$0"
+    ],
+    "description": "Insert Obsidian CSS custom property palette"
+  },
+  "Center Flex Container": {
+    "prefix": "flexc",
+    "body": [
+      "display: flex;",
+      "align-items: center;",
+      "justify-content: center;",
+      "gap: ${1:1rem};$0"
+    ],
+    "description": "Centered flexbox layout rules"
+  },
+  "Responsive Grid": {
+    "prefix": "gridauto",
+    "body": [
+      "display: grid;",
+      "grid-template-columns: repeat(auto-fit, minmax(${1:240px}, 1fr));",
+      "gap: ${2:1.5rem};$0"
+    ],
+    "description": "Auto-fit responsive CSS grid"
+  }
+}

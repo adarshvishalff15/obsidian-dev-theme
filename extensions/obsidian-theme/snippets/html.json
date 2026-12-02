@@ -1,0 +1,29 @@
+{
+  "HTML5 Document": {
+    "prefix": "html5",
+    "body": [
+      "<!DOCTYPE html>",
+      "<html lang=\"${1:en}\">",
+      "<head>",
+      "\t<meta charset=\"UTF-8\" />",
+      "\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+      "\t<title>${2:Document}</title>",
+      "</head>",
+      "<body>",
+      "\t$0",
+      "</body>",
+      "</html>"
+    ],
+    "description": "Accessible HTML5 document boilerplate"
+  },
+  "Stylesheet Link": {
+    "prefix": "linkcss",
+    "body": ["<link rel=\"stylesheet\" href=\"${1:styles.css}\" />"],
+    "description": "Link external CSS stylesheet"
+  },
+  "Module Script": {
+    "prefix": "scriptmod",
+    "body": ["<script type=\"module\" src=\"${1:main.js}\"></script>"],
+    "description": "Include ES module script"
+  }
+}

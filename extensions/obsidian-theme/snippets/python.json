@@ -1,0 +1,22 @@
+{
+  "Main Entrypoint Guard": {
+    "prefix": "ifmain",
+    "body": ["def main() -> None:", "\t${1:pass}", "", "", "if __name__ == \"__main__\":", "\tmain()$0"],
+    "description": "Standard Python main entrypoint"
+  },
+  "Dataclass Definition": {
+    "prefix": "dcls",
+    "body": ["from dataclasses import dataclass", "", "", "@dataclass(frozen=True)", "class ${1:Model}:", "\t${2:name}: ${3:str}$0"],
+    "description": "Create a frozen dataclass"
+  },
+  "Typed Function": {
+    "prefix": "dfn",
+    "body": ["def ${1:name}(${2:arg}: ${3:str}) -> ${4:None}:", "\t\"\"\"${5:Summary.}\"\"\"", "\t${0:pass}"],
+    "description": "Typed function with docstring"
+  },
+  "With Open File": {
+    "prefix": "wopen",
+    "body": ["with open(${1:path}, \"${2:r}\", encoding=\"utf-8\") as ${3:f}:", "\t${0:content = f.read()}"],
+    "description": "Open file safely with UTF-8 encoding"
+  }
+}

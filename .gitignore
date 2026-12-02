@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Packaged extension artifacts
+*.vsix
+extensions/**/*.vsix
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
+
+# Build & test outputs
+dist/
+coverage/
+.vscode-test/
